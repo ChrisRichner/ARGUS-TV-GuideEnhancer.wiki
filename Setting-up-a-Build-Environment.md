@@ -1,0 +1,1 @@
+Beside Visual Studio to compile the source code you optionally need to install <http://wixtoolset.org/> to build the setup and <http://nunit.org/> to let the unit tests run
