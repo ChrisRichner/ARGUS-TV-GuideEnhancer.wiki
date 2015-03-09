@@ -8,7 +8,7 @@ Code
 - upload setup & change log (git log --oneline --decorate --color) to github.com
 
 Announce the release in the forum
-
+```
 Argus-TV Guide Enhancer v2.3.x available now!
 
 [b]Changelog[/b]
@@ -25,3 +25,4 @@ Download -> https://github.com/ChrisRichner/ARGUS-TV-GuideEnhancer/releases/tag/
 Don't hesitate to contact me in case of issues or questions 
 
 Enjoy
+```
