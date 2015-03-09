@@ -1,4 +1,4 @@
-Code
+###Build
 - gitflow start release
 - update assembly version info
 - move msi Upgrade Id to UpgradeCode
@@ -7,7 +7,7 @@ Code
 - create setup
 - upload setup & change log (git log --oneline --decorate --color) to github.com
 
-Announce the release in the forum
+###Announce the release in the forum
 ```
 Argus-TV Guide Enhancer v2.3.x available now!
 
