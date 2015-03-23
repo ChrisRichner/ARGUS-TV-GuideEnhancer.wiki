@@ -1,9 +1,9 @@
 ###Build
-- gitflow start release
+- [git flow](http://danielkummer.github.io/git-flow-cheatsheet/) start release
 - update assembly version info
 - move msi Upgrade Id to UpgradeCode
 - create new guid for Upgrade Id
-- git flow finish release
+- [git flow](http://danielkummer.github.io/git-flow-cheatsheet/) finish release
 - create setup
 - upload setup & change log (git log --oneline --decorate --color) to github.com
 
